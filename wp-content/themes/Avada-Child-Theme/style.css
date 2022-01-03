@@ -1,0 +1,15 @@
+/*
+Theme Name: Avada Child
+Description: Child theme for Avada theme
+Author: ThemeFusion
+Author URI: https://theme-fusion.com
+Template: Avada
+Version: 1.0.0
+Text Domain:  Avada
+*/
+@media screen and (max-width:640px){
+	li.fusion-mobile-nav-item a.fusion-textcolor-highlight span.menu-text img {
+		vertical-align: middle!important;
+		margin-right: 10px!important
+	}
+}
